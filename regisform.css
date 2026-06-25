@@ -1,0 +1,14 @@
+#registrationForm {                           
+ background-color:bisque;
+ border: 1px dotted black;
+ width: 300px;
+ height: 60px;
+ color:black;
+}
+
+.newform{
+    background-color:purple;
+    color:white;
+    width: 500px;
+    height: 500px;
+}
